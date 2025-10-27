@@ -1,0 +1,152 @@
+body {
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #f6c0ed, #f9e8df);
+    color: #4b3b2b;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    position: relative;
+}
+
+/* Partículas de fondo */
+.particles {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    background-image: radial-gradient(rgba(255,255,255,0.3) 1px, transparent 1px);
+    background-size: 20px 20px;
+    animation: moveParticles 60s linear infinite;
+    z-index: 0;
+}
+
+@keyframes moveParticles {
+    0% { background-position: 0 0; }
+    100% { background-position: 1000px 1000px; }
+}
+
+/* Header */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #f0cbb7;
+    padding: 15px 40px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    position: relative;
+    z-index: 2;
+}
+
+header h1 {
+    font-size: 1.8em;
+    color: #5a3b2c;
+}
+
+/* Botón atrás */
+.back-button {
+    background-color: #d7a98c;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.back-button:hover {
+    background-color: #b4856e;
+    transform: scale(1.05);
+}
+
+/* Timeline */
+.timeline {
+    position: relative;
+    width: 90%;
+    margin: 50px auto;
+    z-index: 1;
+}
+
+.timeline-line {
+    position: absolute;
+    left: 50%;
+    width: 4px;
+    height: 100%;
+    background: #b88a73;
+    transform: translateX(-50%);
+}
+
+/* Items del timeline */
+.timeline-item {
+    position: relative;
+    width: 50%;
+    padding: 20px 40px;
+    box-sizing: border-box;
+}
+
+.timeline-item.left { left: 0; text-align: right; }
+.timeline-item.right { left: 50%; text-align: left; }
+
+.timeline-item .content {
+    background: rgba(255,255,255,0.95);
+    padding: 30px 20px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    position: relative;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.timeline-item .content:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 20px 45px rgba(0,0,0,0.25);
+}
+
+/* Iconos */
+.timeline-item .icon {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+}
+
+/* Títulos y texto */
+.timeline-item h2 {
+    font-size: 1.8em;
+    color: #8b5a2b;
+    margin-bottom: 10px;
+    text-shadow: 0 0 8px rgba(255,215,180,0.7);
+}
+
+.timeline-item p {
+    font-size: 1.1em;
+    line-height: 1.5;
+    color: #4b3b2b;
+}
+
+/* Imágenes con parallax leve */
+.parallax-img {
+    width: 150px;
+    border-radius: 10px;
+    margin-top: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease;
+}
+
+.parallax-img:hover { transform: scale(1.05) rotate(-2deg); }
+
+/* Conexión con línea central */
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background: #f0cbb7;
+    border-radius: 50%;
+    top: 30px;
+    z-index: 1;
+}
+
+.timeline-item.left::before { right: -10px; }
+.timeline-item.right::before { left: -10px; }
+
+/* Fade-in animation */
+.fade-in { opacity: 0; transform: translateY(30px); transition: all 0.8s ease-out; }
+.fade-in.appear { opacity: 1; transform: translateY(0); }

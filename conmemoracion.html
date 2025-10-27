@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Conmemoración - Elizabeth Blackwell</title>
+<link rel="stylesheet" href="conmemoracion.css">
+</head>
+<body>
+
+<header>
+    <button class="back-button" onclick="window.location.href='index.html'">← Atrás</button>
+    <h1>Conmemoración de Elizabeth Blackwell</h1>
+</header>
+
+<div class="particles"></div> <!-- Fondo con partículas -->
+
+<section class="timeline">
+
+    <div class="timeline-line"></div>
+
+    <div class="timeline-item left fade-in">
+        <div class="content">
+            <div class="icon">🎂</div>
+            <h2>1821</h2>
+            <p>Nace en Bristol, Inglaterra, iniciando una vida dedicada a la educación y la igualdad.</p>
+            
+        </div>
+    </div>
+
+    <div class="timeline-item right fade-in">
+        <div class="content">
+            <div class="icon">🎓</div>
+            <h2>1847</h2>
+            <p>Ingresó a Geneva Medical College, desafiando las normas de la época y convirtiéndose en pionera en medicina femenina.</p>
+            
+        </div>
+    </div>
+
+    <div class="timeline-item left fade-in">
+        <div class="content">
+            <div class="icon">🏥</div>
+            <h2>1849</h2>
+            <p>Se graduó como la primera mujer médica en Estados Unidos, rompiendo barreras históricas.</p>
+            
+        </div>
+    </div>
+
+    <div class="timeline-item right fade-in">
+        <div class="content">
+            <div class="icon">📚</div>
+            <h2>1857</h2>
+            <p>Fundó el New York Infirmary para mujeres y niños, ofreciendo educación y atención médica de calidad.</p>
+            
+        </div>
+    </div>
+
+    <div class="timeline-item left fade-in">
+        <div class="content">
+            <div class="icon">🌟</div>
+            <h2>1910</h2>
+            <p>Fallece dejando un legado imborrable que inspira a generaciones de médicas y activistas.</p>
+        </div>
+    </div>
+
+</section>
+
+<script>
+// Animación fade-in al hacer scroll
+const faders = document.querySelectorAll('.fade-in');
+const appearOptions = { threshold: 0.2, rootMargin: "0px 0px -50px 0px" };
+
+const appearOnScroll = new IntersectionObserver(function(entries, appearOnScroll){
+    entries.forEach(entry => {
+        if(entry.isIntersecting){
+            entry.target.classList.add('appear');
+            appearOnScroll.unobserve(entry.target);
+        }
+    });
+}, appearOptions);
+
+faders.forEach(fader => {
+    appearOnScroll.observe(fader);
+});
+</script>
+
+</body>
+</html>

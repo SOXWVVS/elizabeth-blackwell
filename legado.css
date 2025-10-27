@@ -1,0 +1,77 @@
+body {
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #f9e8df, #f6d2c0);
+    color: #4b3b2b;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+
+/* Encabezado */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #f0cbb7;
+    padding: 15px 40px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    font-size: 1.8em;
+    letter-spacing: 1px;
+    color: #5a3b2c;
+}
+
+/* Botón Atrás */
+.back-button {
+    background-color: #d7a98c;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    color: white;
+    font-weight: bold;
+    font-size: 1em;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.back-button:hover {
+    background-color: #b4856e;
+    transform: scale(1.05);
+}
+
+/* Sección de Legado */
+.legado-section {
+    width: 80%;
+    margin: 50px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* Tarjetas de Legado */
+.card {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 30px 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+.card h2 {
+    font-size: 1.8em;
+    color: #8b5a2b;
+    margin-bottom: 15px;
+}
+
+.card p {
+    font-size: 1.1em;
+    line-height: 1.6;
+    color: #4b3b2b;
+}

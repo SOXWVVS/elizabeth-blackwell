@@ -1,0 +1,110 @@
+body {
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #fdf6f0, #f7d6bf);
+    color: #4b3b2b;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+
+/* Encabezado */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #e8c9a3;
+    padding: 15px 40px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    font-size: 1.8em;
+    letter-spacing: 1px;
+}
+
+/* Botón Atrás */
+.back-button {
+    background-color: #d8b48a;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    color: white;
+    font-weight: bold;
+    font-size: 1em;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.back-button:hover {
+    background-color: #b48b67;
+    transform: scale(1.05);
+}
+
+/* Tarjeta principal */
+.card {
+    background-color: rgba(255, 255, 255, 0.8);
+    width: 70%;
+    margin: 50px auto;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 30px;
+    backdrop-filter: blur(10px);
+}
+
+.card img {
+    width: 250px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+}
+
+.card img:hover {
+    transform: scale(1.05);
+}
+
+.info p {
+    margin: 10px 0;
+    font-size: 1.1em;
+}
+
+.info strong {
+    color: #8b5a2b;
+}
+
+.contenedor {
+  background-color: rgba(255, 248, 240, 0.85);
+  backdrop-filter: blur(5px);
+  border: 2px solid #d4b59d;
+  border-radius: 20px;
+  padding: 40px;
+  max-width: 600px;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+h1 {
+  font-size: 2.5em;
+  color: #6b3e2e;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+  text-shadow: 1px 1px 2px #fff4eb;
+}
+
+.tarjeta p {
+  font-size: 1.2em;
+  line-height: 1.6;
+  margin: 10px 0;
+  background: rgba(255, 255, 255, 0.6);
+  border-left: 4px solid #c7a17a;
+  padding: 8px 15px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.tarjeta p:hover {
+  background: rgba(255, 255, 255, 0.9);
+  transform: translateX(5px);
+}
